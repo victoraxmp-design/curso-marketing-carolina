@@ -302,7 +302,7 @@ const COURSE_DATA = {
             <h2>Pilar 3: Meta Ads con IA</h2>
             <p><strong>Qué es:</strong> Pagar por alcance de forma inteligente usando Advantage+ Audience y creatividades validadas.</p>
             <p><strong>Herramientas:</strong> Meta Ads Manager, Meta Pixel, Canva AI (creatividades).</p>
-            <p><strong>Presupuesto mínimo:</strong> $${CONFIG.adBudgetDaily.toLocaleString('es-CO')} COP/día por ${CONFIG.adBudgetMinDays} días.</p>
+            <p><strong>Presupuesto mínimo:</strong> $${CONFIG.adBudgetDaily.toLocaleString("es-CO")} COP/día por ${CONFIG.adBudgetMinDays} días.</p>
 
             <h2>Pilar 4: Email Marketing Automatizado</h2>
             <p><strong>Qué es:</strong> Convertir visitantes en leads y leads en clientes con secuencias automatizadas.</p>
@@ -311,7 +311,7 @@ const COURSE_DATA = {
 
             <div class="info-box">
               <div class="info-box-title">📊 Presupuesto en Pesos Colombianos</div>
-              <p>Para aprender en Meta Ads con datos útiles, el presupuesto mínimo real es <strong>$${CONFIG.adBudgetDaily.toLocaleString('es-CO')} COP/día por ${CONFIG.adBudgetMinDays} días</strong> (total: $${(CONFIG.adBudgetDaily * CONFIG.adBudgetMinDays).toLocaleString('es-CO')} COP). Esto permite que el algoritmo complete su fase de aprendizaje con aproximadamente 50 eventos de optimización.</p>
+              <p>Para aprender en Meta Ads con datos útiles, el presupuesto mínimo real es <strong>$${CONFIG.adBudgetDaily.toLocaleString("es-CO")} COP/día por ${CONFIG.adBudgetMinDays} días</strong> (total: $${(CONFIG.adBudgetDaily * CONFIG.adBudgetMinDays).toLocaleString("es-CO")} COP). Esto permite que el algoritmo complete su fase de aprendizaje con aproximadamente 50 eventos de optimización.</p>
             </div>
 
             <h2>Analogía: Las 4 Patas de la Mesa</h2>
@@ -1110,7 +1110,7 @@ const COURSE_DATA = {
               <li>Ve a Ads Manager → Crear campaña</li>
               <li>Selecciona objetivo según tu situación (Tráfico o Conversiones)</li>
               <li>En "Audiencia", activa "Advantage+ Audience"</li>
-              <li>Define presupuesto: $${CONFIG.adBudgetDaily.toLocaleString('es-CO')} COP/día</li>
+              <li>Define presupuesto: $${CONFIG.adBudgetDaily.toLocaleString("es-CO")} COP/día</li>
               <li>Selecciona ubicaciones: Automáticas (deja que Meta decida)</li>
               <li>En "Anuncio", sube tu primera creatividad</li>
             </ol>
@@ -1122,7 +1122,7 @@ const COURSE_DATA = {
               'Entra a Ads Manager y haz clic en "Crear".',
               'Selecciona objetivo: Tráfico (si no tienes pixel) o Conversiones (si sí lo tienes).',
               'Activa Advantage+ Audience en el conjunto de anuncios.',
-              'Configura presupuesto: $${CONFIG.adBudgetDaily.toLocaleString('es-CO')} COP/día.',
+              'Configura presupuesto: $${CONFIG.adBudgetDaily.toLocaleString("es-CO")} COP/día.',
               'Define duración: ${CONFIG.adBudgetMinDays} días.',
               'Guarda como borrador (no publiques aún; necesitas las creatividades de la siguiente lección).'
             ]
@@ -1132,7 +1132,7 @@ const COURSE_DATA = {
             'Estructura de campaña creada en Ads Manager',
             'Advantage+ Audience activado',
             'Objetivo correcto según mi situación (Tráfico o Conversiones)',
-            'Presupuesto configurado: $${CONFIG.adBudgetDaily.toLocaleString('es-CO')} COP/día',
+            'Presupuesto configurado: $${CONFIG.adBudgetDaily.toLocaleString("es-CO")} COP/día',
             'Duración definida: ${CONFIG.adBudgetMinDays} días',
             'Campaña guardada como borrador'
           ],
@@ -1458,7 +1458,7 @@ const COURSE_DATA = {
           },
           checklist: [
             'Campaña publicada con 3 variantes',
-            'Presupuesto: $${CONFIG.adBudgetDaily.toLocaleString('es-CO')} COP/día',
+            'Presupuesto: $${CONFIG.adBudgetDaily.toLocaleString("es-CO")} COP/día',
             'Alarma configurada para el día 8',
             'Nota física o digital: "No tocar hasta día 8"',
             'Ads Manager cerrado en navegador',
@@ -1537,10 +1537,10 @@ const COURSE_DATA = {
             <h2>Escalado Inteligente: La Regla del 20%</h2>
             <p>Nunca dupliques el presupuesto de golpe. Eso confunde al algoritmo. La regla:</p>
             <ol>
-              <li>Día 1: $${CONFIG.adBudgetDaily.toLocaleString('es-CO')} COP</li>
-              <li>Día 15 (si ROAS > meta): $${(CONFIG.adBudgetDaily * 1.2).toLocaleString('es-CO')} COP (+20%)</li>
-              <li>Día 20 (si sigue bien): $${(CONFIG.adBudgetDaily * 1.4).toLocaleString('es-CO')} COP (+20% más)</li>
-              <li>Día 25: $${(CONFIG.adBudgetDaily * 1.7).toLocaleString('es-CO')} COP</li>
+              <li>Día 1: $${CONFIG.adBudgetDaily.toLocaleString("es-CO")} COP</li>
+              <li>Día 15 (si ROAS > meta): $${(CONFIG.adBudgetDaily * 1.2).toLocaleString("es-CO")} COP (+20%)</li>
+              <li>Día 20 (si sigue bien): $${(CONFIG.adBudgetDaily * 1.4).toLocaleString("es-CO")} COP (+20% más)</li>
+              <li>Día 25: $${(CONFIG.adBudgetDaily * 1.7).toLocaleString("es-CO")} COP</li>
               <li>Máximo recomendado: No aumentar más del 30% cada 3 días</li>
             </ol>
 
@@ -2899,7 +2899,7 @@ function getTotalProgress() {
 }
 
 function updateHeaderStats() {
-  document.getElementById('headerXP').textContent = userState.xp.toLocaleString('es-CO');
+  document.getElementById('headerXP').textContent = userState.xp.toLocaleString("es-CO");
   document.getElementById('headerLevel').textContent = userState.level;
   document.getElementById('headerStreak').textContent = userState.streak;
 }
@@ -2981,7 +2981,7 @@ function showDashboard() {
 function updateDashboard() {
   const progress = getTotalProgress();
   document.getElementById('dashProgress').textContent = progress + '%';
-  document.getElementById('dashXP').textContent = userState.xp.toLocaleString('es-CO');
+  document.getElementById('dashXP').textContent = userState.xp.toLocaleString("es-CO");
   document.getElementById('dashLessons').textContent = `${userState.completedLessons.length}/${CONFIG.totalLessons}`;
   document.getElementById('dashBadges').textContent = `${userState.unlockedBadges.length}/${BADGES.length}`;
 

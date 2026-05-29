@@ -1,0 +1,52 @@
+[
+  {
+    "id": "prompting",
+    "name": "Prompt Engineering",
+    "icon": "💬"
+  },
+  {
+    "id": "design",
+    "name": "Diseño Visual IA",
+    "icon": "🎨"
+  },
+  {
+    "id": "video",
+    "name": "Edición de Video",
+    "icon": "🎬"
+  },
+  {
+    "id": "analytics",
+    "name": "Analítica Web",
+    "icon": "📈"
+  },
+  {
+    "id": "ads",
+    "name": "Meta Ads",
+    "icon": "💰"
+  },
+  {
+    "id": "email",
+    "name": "Email Marketing",
+    "icon": "📧"
+  },
+  {
+    "id": "seo",
+    "name": "SEO Técnico",
+    "icon": "🔍"
+  },
+  {
+    "id": "dashboards",
+    "name": "Dashboards",
+    "icon": "🎛️"
+  },
+  {
+    "id": "crm",
+    "name": "CRM + IA",
+    "icon": "🤖"
+  },
+  {
+    "id": "strategy",
+    "name": "Estrategia 90D",
+    "icon": "📋"
+  }
+]

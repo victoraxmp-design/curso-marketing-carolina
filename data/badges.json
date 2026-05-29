@@ -1,0 +1,86 @@
+[
+  {
+    "id": "first_post",
+    "name": "Primer Impulso",
+    "icon": "🚀",
+    "desc": "Publicar primer contenido con IA",
+    "rarity": "common"
+  },
+  {
+    "id": "buyer_persona",
+    "name": "Cliente Ideal",
+    "icon": "🎯",
+    "desc": "Documentar buyer persona validado",
+    "rarity": "common"
+  },
+  {
+    "id": "visual_creator",
+    "name": "Creador Visual",
+    "icon": "🎨",
+    "desc": "Crear 5 piezas en Canva AI",
+    "rarity": "common"
+  },
+  {
+    "id": "reel_master",
+    "name": "Reel Master",
+    "icon": "🎬",
+    "desc": "Publicar primer video con CapCut",
+    "rarity": "common"
+  },
+  {
+    "id": "data_driven",
+    "name": "Data Driven",
+    "icon": "📊",
+    "desc": "Conectar GA4 + Looker Studio",
+    "rarity": "rare"
+  },
+  {
+    "id": "smart_investor",
+    "name": "Inversor Inteligente",
+    "icon": "💰",
+    "desc": "Lanzar primera campaña Meta Ads",
+    "rarity": "rare"
+  },
+  {
+    "id": "scientist",
+    "name": "Científico",
+    "icon": "🧪",
+    "desc": "Completar A/B test con 3 variantes",
+    "rarity": "rare"
+  },
+  {
+    "id": "automator",
+    "name": "Automatizador",
+    "icon": "📧",
+    "desc": "Activar 3 flujos de email",
+    "rarity": "rare"
+  },
+  {
+    "id": "indexed",
+    "name": "Indexado",
+    "icon": "🔍",
+    "desc": "Corregir errores en Search Console",
+    "rarity": "rare"
+  },
+  {
+    "id": "command_center",
+    "name": "Command Center",
+    "icon": "🎛️",
+    "desc": "Dashboard de 4 pilares funcionando",
+    "rarity": "epic"
+  },
+  {
+    "id": "neural_strategist",
+    "name": "Estratega Neural",
+    "icon": "🧠",
+    "desc": "Completar plan de 90 días con CRM",
+    "rarity": "epic"
+  },
+  {
+    "id": "pareto_master",
+    "name": "Pareto Master",
+    "icon": "⚡",
+    "desc": "Certificación final del curso",
+    "rarity": "legendary"
+  }
+]
