@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curso Marketing Carolina - Sistema Premium de Marketing Digital con IA. Desde cero hasta nivel profesional.">
+  <title>Curso Marketing Carolina | Academia de Marketing Digital con IA</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="header-brand">
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+          <i class="fas fa-bars"></i>
+        </button>
+        <img src="assets/logo.svg" alt="Curso Marketing Carolina">
+        <h1>Curso Marketing Carolina</h1>
+      </div>
+      <div class="header-stats">
+        <div class="stat-item">
+          <i class="fas fa-star"></i>
+          <span>XP: <span class="stat-value" id="headerXP">0</span></span>
+        </div>
+        <div class="stat-item">
+          <i class="fas fa-layer-group"></i>
+          <span>Nivel: <span class="stat-value" id="headerLevel">1</span></span>
+        </div>
+        <div class="stat-item">
+          <i class="fas fa-fire"></i>
+          <span>Streak: <span class="stat-value" id="headerStreak">0</span>d</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Overlay para mobile -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Sidebar -->
+    <aside class="app-sidebar" id="sidebar">
+      <div class="sidebar-logo">
+        <img src="assets/logo.svg" alt="CMC">
+        <div class="brand-text">
+          <span class="brand-name">Marketing Carolina</span>
+          <span class="brand-tagline">Sistema de Marketing con IA</span>
+        </div>
+      </div>
+
+      <nav class="nav-levels" id="navLevels">
+        <!-- Generado dinámicamente por JS -->
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="app-main" id="mainContent">
+      <!-- Dashboard View -->
+      <div class="dashboard-view" id="dashboardView">
+        <div class="dashboard-header">
+          <h2>Panel de Control</h2>
+          <p>Bienvenido a tu sistema de aprendizaje. Tu progreso se guarda automáticamente.</p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card stagger-1">
+            <div class="stat-card-icon"><i class="fas fa-chart-line"></i></div>
+            <div class="stat-card-value" id="dashProgress">0%</div>
+            <div class="stat-card-label">Progreso Total</div>
+          </div>
+          <div class="stat-card stagger-2">
+            <div class="stat-card-icon teal"><i class="fas fa-star"></i></div>
+            <div class="stat-card-value" id="dashXP">0</div>
+            <div class="stat-card-label">XP Acumulado</div>
+          </div>
+          <div class="stat-card stagger-3">
+            <div class="stat-card-icon purple"><i class="fas fa-book-open"></i></div>
+            <div class="stat-card-value" id="dashLessons">0/23</div>
+            <div class="stat-card-label">Lecciones Completadas</div>
+          </div>
+          <div class="stat-card stagger-4">
+            <div class="stat-card-icon rose"><i class="fas fa-trophy"></i></div>
+            <div class="stat-card-value" id="dashBadges">0/12</div>
+            <div class="stat-card-label">Insignias Desbloqueadas</div>
+          </div>
+        </div>
+
+        <div class="progress-section">
+          <h3><i class="fas fa-bullseye" style="color: var(--accent-gold);"></i> Progreso por Nivel</h3>
+          <div class="main-progress">
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" id="mainProgressBar" style="width: 0%"></div>
+            </div>
+            <div class="progress-text">
+              <span>Explorador</span>
+              <span class="value" id="progressText">0% completado</span>
+              <span>Estratega</span>
+            </div>
+          </div>
+
+          <div class="skills-grid" id="skillsGrid">
+            <!-- Generado dinámicamente -->
+          </div>
+        </div>
+
+        <div class="progress-section">
+          <h3><i class="fas fa-medal" style="color: var(--accent-gold);"></i> Tus Insignias</h3>
+          <div class="badges-grid" id="badgesGrid">
+            <!-- Generado dinámicamente -->
+          </div>
+        </div>
+
+        <div class="progress-section">
+          <h3><i class="fas fa-rocket" style="color: var(--accent-teal);"></i> Próximo Hito</h3>
+          <div id="nextMilestone">
+            <!-- Generado dinámicamente -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Lesson View -->
+      <div class="lesson-view" id="lessonView" style="display: none;">
+        <div class="lesson-breadcrumb" id="lessonBreadcrumb">
+          <a href="#" onclick="showDashboard()">Inicio</a>
+          <i class="fas fa-chevron-right" style="font-size: 0.7rem;"></i>
+          <span id="breadcrumbLevel">Nivel 1</span>
+          <i class="fas fa-chevron-right" style="font-size: 0.7rem;"></i>
+          <span class="current" id="breadcrumbLesson">Lección 1.1</span>
+        </div>
+
+        <div class="lesson-header">
+          <h1 id="lessonTitle">Título de la Lección</h1>
+          <div class="lesson-meta">
+            <div class="lesson-meta-item">
+              <i class="fas fa-clock"></i>
+              <span id="lessonDuration">15 min</span>
+            </div>
+            <div class="lesson-meta-item">
+              <i class="fas fa-signal"></i>
+              <span id="lessonDifficulty">Principiante</span>
+            </div>
+            <div class="lesson-meta-item">
+              <i class="fas fa-tools"></i>
+              <span id="lessonTools">ChatGPT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lesson-content" id="lessonContent">
+          <!-- Contenido generado dinámicamente -->
+        </div>
+
+        <div class="quiz-container" id="quizContainer" style="display: none;">
+          <h3><i class="fas fa-question-circle"></i> Verifica tu Conocimiento</h3>
+          <div id="quizQuestions">
+            <!-- Generado dinámicamente -->
+          </div>
+          <div class="btn-group">
+            <button class="btn btn-primary" id="submitQuizBtn" onclick="submitQuiz()">
+              <i class="fas fa-check-circle"></i> Enviar Respuestas
+            </button>
+          </div>
+          <div id="quizResult" style="display: none; margin-top: 1.5rem;"></div>
+        </div>
+
+        <div class="btn-group" id="lessonActions">
+          <button class="btn btn-secondary" onclick="showDashboard()">
+            <i class="fas fa-arrow-left"></i> Volver al Panel
+          </button>
+          <button class="btn btn-primary" id="markCompleteBtn" onclick="markLessonComplete()">
+            <i class="fas fa-check"></i> Marcar como Completada
+          </button>
+        </div>
+      </div>
+
+      <!-- Level Lock Modal -->
+      <div class="level-lock-overlay" id="levelLockModal" style="display: none;">
+        <div class="lock-modal">
+          <span class="lock-modal-icon">🔒</span>
+          <h3>Nivel Bloqueado</h3>
+          <p id="lockMessage">Debes completar el nivel anterior para desbloquear este contenido.</p>
+          <button class="btn btn-primary" onclick="closeLockModal()">
+            <i class="fas fa-arrow-left"></i> Volver al Panel
+          </button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Scripts -->
+  <script src="js/app.js"></script>
+</body>
+</html>
